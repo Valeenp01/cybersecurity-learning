@@ -1,0 +1,60 @@
+Lab 003 - Introduction to Nmap
+
+1. Objective
+
+Understand the basics of Nmap scan results, identify open and closed ports, recognize common network services, and evaluate potential security risks.
+
+2. Environment
+
+- Exercise type: Simulated Nmap output
+- Tool studied: Nmap
+- Focus: Port states and service identification
+
+Note: This exercise used simulated scan results for educational purposes. No real network scan was performed.
+
+3. Scan Results
+
+PORT     STATE    SERVICE
+21/tcp   open     ftp
+22/tcp   open     ssh
+80/tcp   open     http
+443/tcp  open     https
+3306/tcp closed   mysql
+
+4. Analysis
+
+The results show four open ports and one closed port.
+
+- 21/tcp - FTP: File Transfer Protocol. Traditional FTP does not encrypt transmitted information, which can expose credentials and data.
+- 22/tcp - SSH: Secure Shell. Allows remote access through an encrypted connection.
+- 80/tcp - HTTP: Used for web communication without encryption.
+- 443/tcp - HTTPS: Used for encrypted web communication.
+- 3306/tcp - MySQL: Commonly used by MySQL databases. The port is closed, meaning the host responded but no service was accepting connections on that port.
+
+Port states
+
+- Open: A service is accepting connections.
+- Closed: The host responds, but no service is listening on that port.
+- Filtered: Nmap cannot determine whether the port is open because a filtering device or rule interferes with the scan.
+
+5. Security Assessment
+
+FTP would be one of the first services I would investigate because traditional FTP does not encrypt transmitted information.
+
+However, all exposed services should be reviewed to verify their configuration, versions, access controls, and potential vulnerabilities.
+
+An open port does not automatically mean that a system is vulnerable.
+
+6. Conclusion
+
+This exercise helped me understand how to interpret basic Nmap results, identify common network services, and recognize potential security risks.
+
+I learned that identifying open ports is only the first step in a security assessment. Each service must be investigated further to determine whether it represents a real risk.
+
+7. Status
+
+- [x] Identified open ports
+- [x] Recognized SSH as an encrypted remote access service
+- [x] Understood the meaning of a closed port
+- [x] Identified FTP as a service requiring further investigation
+- [ ] Perform a practical Nmap scan in an authorized lab environment
