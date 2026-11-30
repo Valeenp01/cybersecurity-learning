@@ -1,54 +1,80 @@
-
 # Cybersecurity Learning Portfolio
 
 Welcome to my cybersecurity learning portfolio.
 
-I am currently building practical skills in cybersecurity, with a focus on both offensive and defensive security.
+This repository documents my progress in cybersecurity through hands-on labs, technical research, security analysis, and practical exercises.
 
-## About me
+My goal is to develop practical skills and build a strong foundation for a future career in cybersecurity.
 
-- Cybersecurity student (starting formal studies in 2027).
-- Currently learning networking and information security.
-- Exploring Red Team and Blue Team disciplines.
-- Interested in practical labs and real-world security scenarios.
+## About Me
 
-## Areas of learning
+I am currently studying cybersecurity independently through practical exercises and technical research.
 
-- Network security
-- Linux and Windows fundamentals
-- Network reconnaissance
-- Vulnerability assessment
-- Web application security
-- Security monitoring
-- Incident investigation
+I am exploring both offensive security (Red Team) and defensive security (Blue Team) to understand different areas of the field and develop a broad technical foundation.
 
-## Practical labs
+## Areas of Learning
 
-| Project | Area | Status |
+- **Networking:** IP addressing, DNS, TCP/IP, ports, network reconnaissance, and service enumeration.
+- **Windows Security:** Windows services, processes, permissions, and network configuration.
+- **Offensive Security:** Reconnaissance, scanning, and vulnerability assessment.
+- **Defensive Security:** Service analysis, attack surface identification, and security investigation.
+- **Linux and Command Line:** Basic terminal usage and security tools.
+
+## Practical Labs and Reports
+
+### 01 - Networking
+
+| Lab | Description | Status |
 |---|---|---|
-| Network Reconnaissance #001 | Networking | Completed |
-| Network Fundamentals #002 | Networking | In progress |
-| Nmap Introduction #003 | Reconnaissance | In progress |
+| 001 | Network Reconnaissance | Completed |
+| 002 | Network Fundamentals | Practical exercise completed; documentation pending |
+| 003 | Introduction to Nmap | Completed |
+| 004 | Nmap Localhost Scan | Completed |
+| 005 | Windows Network and Service Enumeration | Completed |
 
-## Tools
+Reports:
 
+- [001 - Network Reconnaissance](01-networking/001-network-reconnaissance.md)
+- [003 - Introduction to Nmap](01-networking/003-nmap-introduction.md)
+- [004 - Nmap Localhost Scan](01-networking/004-nmap-localhost-scan.md)
+- [005 - Windows Network and Service Enumeration](01-networking/005-windows-network-service-enumeration.md)
+
+### 04 - Tools and Technical Research
+
+| Lab | Description | Status |
+|---|---|---|
+| 006 | Connected Devices Platform: Architecture and Security Analysis | Completed |
+
+Reports:
+
+- [006 - Connected Devices Platform Analysis](04-tools/006-connected-devices-platform-analysis.md)
+
+## Tools Used
+
+- Windows PowerShell
 - Nmap
-- Wireshark
-- PowerShell
-- Linux
-- Burp Suite
+- Termux
+- Windows networking and service management commands
+- Git and GitHub
 
-## Learning platforms
+## Learning Method
 
-- TryHackMe
-- PortSwigger Web Security Academy
-- CyberDefenders
+My learning process combines:
+
+- Hands-on technical exercises.
+- Independent research using technical documentation.
+- Analysis of command outputs and system behavior.
+- Security assessments and written reports.
+- Documentation of practical progress.
+
+## Learning Platforms and References
+
+- [Microsoft Learn](https://learn.microsoft.com/)
+- [Nmap Documentation](https://nmap.org/book/man.html)
+- [OWASP](https://owasp.org/)
 
 ## Disclaimer
 
-All security exercises are performed in authorized labs, controlled environments or systems I own.
+All practical exercises are performed on my own devices or in authorized environments.
 
----
-
-This portfolio documents my progress, practical exercises and technical projects as I develop my cybersecurity skills.
-
+This repository is intended for educational purposes and documents my personal learning progress.
